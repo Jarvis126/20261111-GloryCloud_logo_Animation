@@ -1,7 +1,3 @@
-# dist/ 与 data/ 由脚本生成
-dist/** linguist-generated=true
-data/** linguist-generated=true
-*.png binary
-*.jpg binary
-*.zip binary
 *.mp4 binary
+*.png binary
+光络云-Logo生长动画.html linguist-generated=true

@@ -1,4 +1,3 @@
-node_modules/
-.dev/
-*.log
+源码/node_modules/
 .DS_Store
+*.log

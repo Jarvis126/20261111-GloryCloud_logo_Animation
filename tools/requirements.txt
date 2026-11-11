@@ -1,4 +1,0 @@
-# tools/measure.py 的依赖（测试环境：Python 3.12、numpy 2.5.4、Pillow 13.0.0、scikit-image 0.26.0）
-numpy>=2.0
-Pillow>=10.0
-scikit-image>=0.24

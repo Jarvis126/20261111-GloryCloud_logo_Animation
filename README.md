@@ -8,7 +8,7 @@
 
 网格展开 → 三个等大正圆成形 → 内圆与起笔、收笔弧 → 字母 G 的构建圆 → 沿辅助线描出轮廓 → 品牌色顺着笔画生长 → 辅助线退场 → 成品停留约 2 秒。动画里的每个圆、每条切线都由标志的规范参数计算得出，最后一帧就是标准 Logo。
 
-标志的网格 + 正圆重建、规范构建图与规格说明在另一个仓库 [glorycloud-logo-construction](https://github.com/Jarvis126/glorycloud-logo-construction)。
+标志的网格 + 正圆重建、规范构建图与规格说明在另一个仓库 [20261111---glorycloud_logo_Draw](https://github.com/Jarvis126/20261111---glorycloud_logo_Draw)。
 
 ## 获取
 
@@ -76,4 +76,4 @@ ffmpeg -i 成片/光络云-Logo生长动画-1080p-25fps.mp4 \
 
 网页播放、浏览器导出和 `npm run video` 渲染共用同一个"时间 → 画面"函数（`frameSVG` / `mountScene`），三者画面逐帧一致。
 
-`源码/src/` 下的 `geom.js`、`model.js`、`construction.js`、`render.js`、`svg.js` 是标志几何模块，拷贝自 [glorycloud-logo-construction](https://github.com/Jarvis126/glorycloud-logo-construction) 的 `src/`。标志规范调整后，请把这 5 个文件同步过来再重新构建，动画就会跟着更新。
+`源码/src/` 下的 `geom.js`、`model.js`、`construction.js`、`render.js`、`svg.js` 是标志几何模块，拷贝自 [20261111---glorycloud_logo_Draw](https://github.com/Jarvis126/20261111---glorycloud_logo_Draw) 的 `src/`。标志规范调整后，请把这 5 个文件同步过来再重新构建，动画就会跟着更新。
